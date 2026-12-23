@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Family Expense Manager//EN
+BEGIN:VEVENT
+UID:daily-expense-reminder@family-expense-manager
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T220000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Record today's expenses
+DESCRIPTION:Open Expenses and add anything you spent today.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Record today's expenses
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
